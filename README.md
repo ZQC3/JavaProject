@@ -35,6 +35,6 @@
 <p align="center"> HTML </p>
 <p align="center"> CSS </p> 
 
-<p align="center">[Midterm]()<p/>
+- [Midterm]()
 
 
