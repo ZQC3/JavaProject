@@ -38,5 +38,9 @@
 ---
 
 <h2>:📧 Miterm Lab Task  </h2>
-<p align="center" src="https://github.com/ZQC3/JavaProject/blob/main/Midterm%20Tasks/STUDENT%20GRADE%20LAB%20TASK%202%20.pdf"> MidTerm </p>
+<p align="center">
+    <a href="https://github.com/ZQC3/JavaProject/blob/main/Midterm%20Tasks/STUDENT%20GRADE%20LAB%20TASK%202%20.pdf">
+        MidTerm Lab task  2 
+    </a>
+</p>
 
