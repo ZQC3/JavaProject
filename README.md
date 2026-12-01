@@ -35,6 +35,6 @@
 <p align="center"> HTML </p>
 <p align="center"> CSS </p> 
 
-- [Midterm]()
+- [Midterm](https://github.com/ZQC3/JavaProject/blob/main/Midterm%20Tasks/STUDENT%20GRADE%20LAB%20TASK%202%20.pdf)
 
 
